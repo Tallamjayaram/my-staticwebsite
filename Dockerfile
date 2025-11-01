@@ -5,4 +5,6 @@ FROM nginx:alpine
 COPY . /usr/share/nginx/html
 
 # Expose port 80
-EXPOSE 80
+EXPOSE 8080
+
+CMD ["nginx",  "=g", "daemon-off;"]
